@@ -9,7 +9,7 @@ from datetime import datetime
 # CONFIG
 # =========================
 
-TOKEN = "8339532089:AAFhOAtYjyG2DsW98r7wk0rpq5ARN8vc0WM"
+TOKEN = "9059043510:AAFNsFZKSEf8kLdERT-VI44iP1llVQcJwUI"
 ADMIN_ID = 7047054214
 USERS_FILE = "users.json"
 
